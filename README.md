@@ -346,6 +346,8 @@ ___
 
   * [YouTube URL 추출기](https://github.com/Soonbum/YoutubeUrlExtractor)(C#): 유튜브의 계정 이름이 주어지면 해당 계정의 모든 유튜브 영상들의 URL을 추출하여 TXT 파일로 작성하는 프로그램
 
+  * [솔리테어, 지뢰찾기](https://github.com/Soonbum/WindowsGames)(JavaScript): 클로드 AI를 이용해 만든 웹 기반 게임 (PC, 모바일 환경 고려)
+
 ___
 
 ### Shared materials
