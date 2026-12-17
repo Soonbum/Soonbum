@@ -364,6 +364,8 @@ ___
 
   * [컴퓨터 과학](https://github.com/Soonbum/ComputerScience)
 
+  * [인공지능 학습](https://github.com/Soonbum/AI_Learning)
+
   * [어셈블리어 스터디](https://github.com/Soonbum/AssemblyLanguage)(Intel x64, Linux, NASM 기준)
   
   * [아두이노 스터디](https://github.com/Soonbum/ArduinoStudy)
