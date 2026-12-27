@@ -346,7 +346,23 @@ ___
 
   * [YouTube URL 추출기](https://github.com/Soonbum/YoutubeUrlExtractor)(C#): 유튜브의 계정 이름이 주어지면 해당 계정의 모든 유튜브 영상들의 URL을 추출하여 TXT 파일로 작성하는 프로그램
 
-  * [솔리테어, 지뢰찾기](https://github.com/Soonbum/WindowsGames)(JavaScript): 클로드 AI를 이용해 만든 웹 기반 게임 (PC, 모바일 환경 고려)
+### AI products
+
+  * [솔리테어, 지뢰찾기](https://github.com/Soonbum/WindowsGames): 클로드 AI를 이용해 만든 웹 기반 게임 (PC, 모바일 모두 가능)
+
+  * [윷놀이](https://github.com/Soonbum/BoardGameYut)
+
+  * [쿼리도](https://github.com/Soonbum/BoardGameQuoridor)
+
+  * [블루마블](https://github.com/Soonbum/BoardGameBlueMarble)
+
+  * [앵무새](https://github.com/Soonbum/Parrots)
+
+  * [우리집 개 크림이](https://github.com/Soonbum/DogCream)
+
+  * [알 낳는 새들](https://github.com/Soonbum/Birds)
+
+  * [성경에 나오는 성막/성전 시뮬레이터](https://github.com/Soonbum/HolyPlaces)
 
 ___
 
